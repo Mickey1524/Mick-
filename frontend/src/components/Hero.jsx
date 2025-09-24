@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { ChevronDown, Download, Mail, Phone, MapPin, ExternalLink } from 'lucide-react';
+import { ChevronDown, Mail, Phone, MapPin, ExternalLink } from 'lucide-react';
 import { Button } from './ui/button';
 import { portfolioData } from '../mock';
 
