@@ -51,7 +51,7 @@ export const portfolioData = {
       degree: "Master of Science in Business Analytics",
       institution: "East Texas A&M University",
       location: "Commerce, Texas, USA",
-      year: "2023-2024"
+      year: "2023-2025"
     },
     {
       degree: "Bachelor of Business Administration in Information Technology",
