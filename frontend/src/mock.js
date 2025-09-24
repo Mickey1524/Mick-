@@ -8,7 +8,7 @@ export const portfolioData = {
     location: "Dallas, TX",
     relocate: "Open to relocate",
     profileImage: "https://customer-assets.emergentagent.com/job_842472af-9103-41c4-b108-24b12641b832/artifacts/jh97ailw_MT.jpg",
-    bio: "Passionate Data Analyst with 4+ years of experience transforming complex data into actionable insights. Currently driving healthcare innovation at CVS Health, previously optimized financial risk models at DMI Finance. Expert in Python, SQL, and machine learning with a track record of improving operational efficiency by 30%+."
+    bio: "Passionate Data Analyst with 4+ years of experience transforming complex data into actionable insights. Currently driving healthcare innovation at CVS Health, previously optimized financial risk models at DMI Finance. Expert in Python, SQL, and machine learning with a track record of improving operational efficiency by 30%."
   },
 
   experience: [
