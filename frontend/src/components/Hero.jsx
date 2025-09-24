@@ -5,21 +5,41 @@ import { portfolioData } from '../mock';
 
 const Hero = () => {
   const [typedText, setTypedText] = useState('');
-  const fullText = 'Transforming Data Into Insights';
+  const [currentPhraseIndex, setCurrentPhraseIndex] = useState(0);
+  const phrases = [
+    'Transforming Data Into Insights',
+    'Building ML Models That Matter',
+    'Driving Business Growth Through Analytics'
+  ];
   
   useEffect(() => {
     let index = 0;
+    let isDeleting = false;
+    const currentPhrase = phrases[currentPhraseIndex];
+    
     const timer = setInterval(() => {
-      if (index < fullText.length) {
-        setTypedText(fullText.slice(0, index + 1));
+      if (!isDeleting && index < currentPhrase.length) {
+        // Typing
+        setTypedText(currentPhrase.slice(0, index + 1));
         index++;
-      } else {
-        clearInterval(timer);
+      } else if (!isDeleting && index === currentPhrase.length) {
+        // Pause at end
+        setTimeout(() => {
+          isDeleting = true;
+        }, 2000);
+      } else if (isDeleting && index > 0) {
+        // Deleting
+        setTypedText(currentPhrase.slice(0, index - 1));
+        index--;
+      } else if (isDeleting && index === 0) {
+        // Move to next phrase
+        isDeleting = false;
+        setCurrentPhraseIndex((prev) => (prev + 1) % phrases.length);
       }
-    }, 100);
+    }, isDeleting ? 50 : 100);
 
     return () => clearInterval(timer);
-  }, []);
+  }, [currentPhraseIndex]);
 
   const scrollToAbout = () => {
     const element = document.querySelector('#about');
