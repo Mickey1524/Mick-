@@ -7,8 +7,8 @@ const Hero = () => {
   const [typedText, setTypedText] = useState('');
   const [currentPhraseIndex, setCurrentPhraseIndex] = useState(0);
   const phrases = [
-    'Transforming Data Into Insights',
-    'Building ML Models That Matter',
+    'Turning Data Into Business Value',
+    'Building ML Models That Matter', 
     'Driving Business Growth Through Analytics'
   ];
   
