@@ -38,8 +38,7 @@ const Hero = () => {
             
             <div className="h-12 flex items-center justify-center lg:justify-start">
               <span className="text-xl sm:text-2xl text-gray-400 font-mono">
-                {typedText}
-                <span className="animate-pulse">|</span>
+                Turning Data Into Business Value
               </span>
             </div>
           </div>
